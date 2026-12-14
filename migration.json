@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "source_repository": "https://github.com/centrexity/GamePKG_Ports",
+  "source_revision": "3ee08c4446646c2242edde7bab3368a7eb444f6b",
+  "package_directory": "2048",
+  "package_id": "com.gamepkg.2048",
+  "repository": "https://github.com/centrexity/GamePKG_Port_PC_2048",
+  "imported_sha256": {
+    ".gitignore": "63435ec4248b3898bd0690fe6f1ced292c824849b4bb71c620c61edf486a77af",
+    "2048/CREDITS.md": "92552b3c8ecf7455da6f64a285dc4478703ed179deb0e51e3cb73669cacaef30",
+    "2048/LICENSE": "1e105e02c71d6025da4dba063b52d488c561716ccd7de7ca78b98e9af46eefbd",
+    "2048/NOTICE": "25414abb02414abe8db1d1385e5a3619c5c568a22aa198a3c64ad3f467807a8a",
+    "2048/assets/LICENSE-2048.txt": "285d15b46b6bb4c1ccaddc5d23c2f16710cdb81f1b1530baef1817cb6ee94aea",
+    "2048/assets/hello.txt": "92c76cd5dd6142e5bf516bbfbb41ec0d42ce5cdedf6bd90079df5d4461ec2652",
+    "2048/manifest.toml": "7a7236c31abee226a90b71d612cf1a3266f1e6f086c26f565b85490ecb56dfdf",
+    "2048/shaders/main.slang": "f19933e8799f4eefd04deb2fd373c55ea8d193d75515881c776c3139d3fc6e4b",
+    "2048/source/Cargo.lock": "28385a27f421a8cc8b417127fdbd67aef322b4394d8d26ad6f8556da0552d843",
+    "2048/source/Cargo.toml": "20ab80309c512dd57fa8ec0550d02727c0048c4d97cd590730b714f23a40430c",
+    "2048/source/src/lib.rs": "a1a0b7d2006c47a4d3c2555d0bbd7c03c54be567bcf390c8a4edb2cd84704cc6",
+    "2048/source/src/model.rs": "20e6e003e677bbbe064a59d6bb5defde36799632ad10e6abffb6abd21fd32eb0",
+    "2048/source/src/platform.rs": "dae34496edb231d986542b3826ff4601f11c7d740c3a032be78c28127f42302f",
+    "2048/source/src/render.rs": "3867db3832b9b12452e380d0c90d5288db4a5d9c90e5cd85947591e42fd20b96",
+    "2048/source/src/rows.rs": "72ce36957e6bbbab384d3dd56d0dc6a4e78689bd1d60f4406c419065c3496c42",
+    "2048/source/src/solver.rs": "567560792965cfeddc3f31d951762d5fb96b77af009c4895b4fe1fb9f3d30f8f",
+    "2048/thumbnail.png": "d7b9d5872e420480a4b93134b095dbbe8f035fdf9ec2154971bc28e0a4d897b2",
+    "AGENTS.md": "a0ea1865a0d47355b4ddc49ceb1dd833c7d94206bda3ba39739f9c78f9cca392",
+    "LICENSE": "d9430e5de3868ce6e9c8fe8cb6b1ab889db16b889d3165e9fc25543eb0e1955a",
+    "creator-identity.json": "ad95c9141f50af5540608aa94c3ca1654367f6d79f32d113eb68822391b3ebe0"
+  }
+}
